@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 360" width="940" height="360">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="65%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.26"/>
+      <stop offset="65%" stop-color="#818cf8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0b1120" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="progGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#4ade80"/>
+    </linearGradient>
+    <radialGradient id="ambientGlow" cx="85%" cy="12%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="outerClip">
+      <rect width="940" height="360" rx="16"/>
+    </clipPath>
+    <clipPath id="plotClip">
+      <rect x="414" y="86" width="444" height="208" rx="4"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#outerClip)">
+    <rect width="940" height="360" fill="url(#cardBg)"/>
+    <rect width="940" height="360" fill="url(#ambientGlow)"/>
+    <rect x="0" y="0" width="940" height="3" fill="url(#topAccent)"/>
+
+    <!-- LEFT PANEL: STATS TELEMETRY -->
+    <g>
+      <circle cx="33" cy="40" r="3.5" fill="#38bdf8"/>
+      <text x="44" y="44" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="11" font-weight="600" fill="#7dd3fc" letter-spacing="1.4">CODEFORCES // TELEMETRY</text>
+
+      <text x="28" y="76" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Nguyen Khoa</text>
+      <text x="28" y="96" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#94a3b8">@dona09khoa_nt  ·  <tspan fill="#94a3b8" font-weight="600">Newbie</tspan></text>
+
+      <!-- Hero Rating -->
+      <text x="28" y="148" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="44" font-weight="800" fill="#f8fafc" letter-spacing="-1">1179</text>
+      <rect x="158" y="118" width="54" height="22" rx="6" fill="#064e3b" stroke="#34d399" stroke-opacity="0.4" stroke-width="1"/>
+      <text x="185" y="133" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" font-weight="700" fill="#34d399">+150</text>
+      <text x="220" y="133" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.5" fill="#64748b">MAX 1179</text>
+      <text x="158" y="148" font-family="'JetBrains Mono',Consolas,monospace" font-size="10" fill="#64748b" letter-spacing="0.6">CURRENT RATING</text>
+
+      <!-- Next Rank Progress Bar -->
+      <text x="28" y="177" font-family="'JetBrains Mono',Consolas,monospace" font-size="10" fill="#94a3b8" letter-spacing="0.5">NEXT: PUPIL (1200)</text>
+      <text x="318" y="177" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="10" font-weight="600" fill="#4ade80">21 pts left</text>
+      <rect x="28" y="186" width="290" height="7" rx="3.5" fill="#1e293b"/>
+      <rect x="28" y="186" width="285" height="7" rx="3.5" fill="url(#progGrad)"/>
+
+      <!-- 2x2 Bento Stat Grid -->
+      <rect x="28" y="212" width="140" height="46" rx="8" fill="#111c33" stroke="#1e293b" stroke-width="1"/>
+      <text x="40" y="230" font-family="'JetBrains Mono',Consolas,monospace" font-size="9.5" fill="#64748b" letter-spacing="0.8">PROBLEMS SOLVED</text>
+      <text x="40" y="249" font-family="'JetBrains Mono',Consolas,monospace" font-size="16" font-weight="700" fill="#e2e8f0">18</text>
+
+      <rect x="178" y="212" width="140" height="46" rx="8" fill="#111c33" stroke="#1e293b" stroke-width="1"/>
+      <text x="190" y="230" font-family="'JetBrains Mono',Consolas,monospace" font-size="9.5" fill="#64748b" letter-spacing="0.8">SUBMISSIONS</text>
+      <text x="190" y="249" font-family="'JetBrains Mono',Consolas,monospace" font-size="16" font-weight="700" fill="#e2e8f0">36</text>
+
+      <rect x="28" y="268" width="140" height="46" rx="8" fill="#111c33" stroke="#1e293b" stroke-width="1"/>
+      <text x="40" y="286" font-family="'JetBrains Mono',Consolas,monospace" font-size="9.5" fill="#64748b" letter-spacing="0.8">RATED CONTESTS</text>
+      <text x="40" y="305" font-family="'JetBrains Mono',Consolas,monospace" font-size="16" font-weight="700" fill="#e2e8f0">5</text>
+
+      <rect x="178" y="268" width="140" height="46" rx="8" fill="#111c33" stroke="#1e293b" stroke-width="1"/>
+      <text x="190" y="286" font-family="'JetBrains Mono',Consolas,monospace" font-size="9.5" fill="#64748b" letter-spacing="0.8">CONTRIBUTION</text>
+      <text x="190" y="305" font-family="'JetBrains Mono',Consolas,monospace" font-size="16" font-weight="700" fill="#e2e8f0">+0</text>
+
+      <text x="28" y="336" font-family="'JetBrains Mono',Consolas,monospace" font-size="9.5" fill="#475569">FRIENDS: 0  ·  UPDATED 2026-12-28 (UTC)</text>
+    </g>
+
+    <!-- DIVIDER -->
+    <line x1="342" y1="28" x2="342" y2="332" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- RIGHT PANEL: RATING TRAJECTORY -->
+    <g>
+      <circle cx="373" cy="40" r="3.5" fill="#818cf8"/>
+      <text x="384" y="44" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="11" font-weight="600" fill="#a5b4fc" letter-spacing="1.4">RATING TRAJECTORY</text>
+      <text x="912" y="44" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.5" fill="#64748b">PEAK <tspan fill="#e2e8f0" font-weight="700">1179</tspan>  ·  5 ROUNDS</text>
+      <text x="368" y="64" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.5" fill="#64748b">Last: Codeforces Round 1134 (Div. 4)</text>
+
+      <!-- Plot Frame -->
+      <rect x="414" y="86" width="444" height="208" rx="4" fill="#080e1a" fill-opacity="0.7" stroke="#1e293b" stroke-width="1"/>
+
+      <rect x="414" y="118.0" width="444" height="176.0" fill="#94a3b8" fill-opacity="0.045" clip-path="url(#plotClip)"/>
+    <rect x="414" y="86.0" width="444" height="32.0" fill="#4ade80" fill-opacity="0.045" clip-path="url(#plotClip)"/>
+    <line x1="414" y1="278.0" x2="858" y2="278.0" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 4"/>
+    <text x="404" y="281.5" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="10" fill="#64748b">200</text>
+    <line x1="414" y1="246.0" x2="858" y2="246.0" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 4"/>
+    <text x="404" y="249.5" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="10" fill="#64748b">400</text>
+    <line x1="414" y1="214.0" x2="858" y2="214.0" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 4"/>
+    <text x="404" y="217.5" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="10" fill="#64748b">600</text>
+    <line x1="414" y1="182.0" x2="858" y2="182.0" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 4"/>
+    <text x="404" y="185.5" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="10" fill="#64748b">800</text>
+    <line x1="414" y1="150.0" x2="858" y2="150.0" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 4"/>
+    <text x="404" y="153.5" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="10" fill="#64748b">1000</text>
+    <line x1="414" y1="86.0" x2="858" y2="86.0" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 4"/>
+    <text x="404" y="89.5" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="10" fill="#64748b">1400</text>
+    <line x1="414" y1="118.0" x2="858" y2="118.0" stroke="#4ade80" stroke-opacity="0.5" stroke-width="1" stroke-dasharray="5 4"/>
+    <text x="404" y="121.5" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="10" font-weight="600" fill="#4ade80">1200</text>
+    <text x="866" y="121.5" text-anchor="start" font-family="'JetBrains Mono',Consolas,monospace" font-size="9" font-weight="700" fill="#4ade80" letter-spacing="0.6">PUPIL</text>
+    <polygon points="428.0,294 428.0,250.0 733.6,196.1 742.1,163.3 818.5,145.4 844.0,121.4 844.0,294" fill="url(#areaGrad)" clip-path="url(#plotClip)"/>
+    <polyline points="428.0,250.0 733.6,196.1 742.1,163.3 818.5,145.4 844.0,121.4" fill="none" stroke="url(#lineGrad)" stroke-width="6" stroke-opacity="0.28" stroke-linecap="round" stroke-linejoin="round" filter="url(#neonGlow)"/>
+    <polyline points="428.0,250.0 733.6,196.1 742.1,163.3 818.5,145.4 844.0,121.4" fill="none" stroke="url(#lineGrad)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="428.0" cy="250.0" r="3.8" fill="#0b1120" stroke="#38bdf8" stroke-width="2"><title>2026-04-30 · Codeforces Round 1096 (Div. 3) (Rating: 375, Rank: #11615)</title></circle>
+    <rect x="416.0" y="223.0" width="32" height="16" rx="4" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+    <text x="432.0" y="234.5" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="9.5" font-weight="700" fill="#cbd5e1">375</text>
+    <circle cx="733.6" cy="196.1" r="3.8" fill="#0b1120" stroke="#38bdf8" stroke-width="2"><title>2026-09-21 · Codeforces Round 1122 (Div. 3) (Rating: 712, Rank: #5875)</title></circle>
+    <rect x="717.6" y="169.1" width="32" height="16" rx="4" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+    <text x="733.6" y="180.6" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="9.5" font-weight="700" fill="#cbd5e1">712</text>
+    <circle cx="742.1" cy="163.3" r="3.8" fill="#0b1120" stroke="#38bdf8" stroke-width="2"><title>2026-09-25 · Codeforces Round 1123 (Div. 2) (Rating: 917, Rank: #7343)</title></circle>
+    <rect x="726.1" y="136.3" width="32" height="16" rx="4" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+    <text x="742.1" y="147.8" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="9.5" font-weight="700" fill="#cbd5e1">917</text>
+    <circle cx="818.5" cy="145.4" r="3.8" fill="#0b1120" stroke="#38bdf8" stroke-width="2"><title>2026-10-31 · Codeforces Round 1131 (Div. 3) (Rating: 1029, Rank: #7050)</title></circle>
+    <rect x="799.5" y="118.4" width="38" height="16" rx="4" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+    <text x="818.5" y="129.9" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="9.5" font-weight="700" fill="#cbd5e1">1029</text>
+    <circle cx="844.0" cy="121.4" r="11" fill="#38bdf8" fill-opacity="0.18"/>
+    <circle cx="844.0" cy="121.4" r="5.5" fill="#0b1120" stroke="#38bdf8" stroke-width="2.6"><title>2026-11-12 · Codeforces Round 1134 (Div. 4) (Rating: 1179, Rank: #2801)</title></circle>
+    <rect x="818.0" y="91.4" width="38" height="16" rx="4" fill="#0f172a" stroke="#38bdf8" stroke-width="1"/>
+    <text x="837.0" y="102.9" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="9.5" font-weight="700" fill="#f8fafc">1179</text>
+    <text x="428.0" y="316" text-anchor="start" font-family="'JetBrains Mono',Consolas,monospace" font-size="10" fill="#64748b">Apr '26</text>
+    <text x="742.1" y="316" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="10" fill="#64748b">Sep '26</text>
+    <text x="844.0" y="316" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="10" fill="#64748b">Nov '26</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="939" height="359" rx="15.5" fill="none" stroke="#1e293b" stroke-width="1"/>
+</svg>
