@@ -1,36 +1,65 @@
-<h1 align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00e5ff&height=180&section=header&text=NGUYỄN%20THÀNH%20KHOA&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=38" alt="Cyan Tech Banner" />
-</h1>
-
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&width=435&lines=Competitive+Programmer;C%2B%2B+%26+Algorithms;High+School+Student" alt="Typing SVG" />
-  </a>
+
+<img width="100%" src="./assets/header.svg" alt="Nguyễn Thành Khoa" />
+
+<br/><br/>
+
+<p>
+  <img src="https://img.shields.io/badge/LANG-C%2B%2B-0f172a?style=flat-square&logo=cplusplus&logoColor=38bdf8&labelColor=1e293b" alt="C++" />
+  <img src="https://img.shields.io/badge/FOCUS-ALGORITHMS_%26_SYSTEMS-0f172a?style=flat-square&labelColor=1e293b&color=818cf8" alt="Focus" />
+  <img src="https://img.shields.io/badge/IELTS-7.0-0f172a?style=flat-square&labelColor=1e293b&color=38bdf8" alt="IELTS 7.0" />
+  <img src="https://img.shields.io/badge/ROAD_TO-ICPC-0f172a?style=flat-square&labelColor=1e293b&color=34d399" alt="ICPC" />
+</p>
+
 </div>
-
-- 🎯 **Focus:** Competitive Programming | C++ | Data Structures & Algorithms
-
-### 🏆 Achievements
-- 🥇 **First Prize** - Provincial Olympiad in Informatics (2026)
-- 🥈 **Second Prize** - Southern Region Youth Informatics Competition (2026)
-- 🥉 **Third Prize** - Dong Nai Provincial Youth Informatics Competition (2026)
-- 🏅 **Consolation Prize** - Provincial Olympiad in Informatics (2025)
 
 ---
 
-### ⚔️ Codeforces Statistics & Progress
+### `01` · Featured Build
 
-<table width="100%" border="0">
+<table>
   <tr>
-    <!-- Cột 1: Bảng Thống Kê Codeforces -->
-    <td width="42%" align="center" valign="middle">
-      <a href="https://codeforces.com/profile/dona09khoa_nt" target="_blank">
-        <img src="https://codeforces-readme-stats.vercel.app/api/card?username=dona09khoa_nt&theme=dark" alt="Codeforces Stats" width="100%" />
-      </a>
-    </td>
-    <!-- Cột 2: Biểu Đồ Đồ Thị Rating -->
-    <td width="58%" align="center" valign="middle">
-      <img src="./cf_rating.png" alt="Codeforces Rating Graph" width="100%" />
+    <td width="100%">
+      <strong>Cyber Detective</strong>  ·  <code>C++</code> <code>Winsock / IPC</code> <code>Gemini API</code><br/>
+      <sub>Standalone desktop anti-scam & security utility combining local offline heuristic analysis with online AI risk scoring over a TCP IPC pipeline.</sub>
     </td>
   </tr>
 </table>
+
+> Sau này bro có thêm repo sản phẩm mới (hoặc muốn gắn link thẳng vào tên **Cyber Detective**) chỉ cần bọc thành `<a href="URL_REPO"><strong>Cyber Detective</strong></a>` và thêm 1 thẻ `<tr>` tương tự là gọn.
+
+---
+
+### `02` · Codeforces Telemetry
+
+<div align="center">
+  <img width="100%" src="./assets/cf-dashboard.svg" alt="Codeforces Dashboard" />
+</div>
+
+---
+
+### `03` · Stack & Judges
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cpp,html,css,js,git,github,vscode&theme=dark" alt="Tech Stack" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Codeforces-0f172a?style=for-the-badge&logo=codeforces&logoColor=38bdf8" alt="Codeforces" />
+<img src="https://img.shields.io/badge/VNOI-0f172a?style=for-the-badge&logo=codeforces&logoColor=818cf8" alt="VNOI" />
+<img src="https://img.shields.io/badge/LQDOJ-0f172a?style=for-the-badge&logo=cplusplus&logoColor=38bdf8" alt="LQDOJ" />
+<img src="https://img.shields.io/badge/Marisaoj-0f172a?style=for-the-badge&logo=target&logoColor=34d399" alt="Marisaoj" />
+
+</div>
+
+---
+
+### `04` · GitHub Activity
+
+<div align="center">
+
+<img height="155" src="https://github-readme-stats.vercel.app/api?username=opkhoa2k92-droid&show_icons=true&hide_border=true&bg_color=0b1120&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1&ring_color=38bdf8" alt="GitHub Stats" />
+<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=opkhoa2k92-droid&layout=compact&hide_border=true&bg_color=0b1120&title_color=38bdf8&text_color=cbd5e1" alt="Top Languages" />
+
+</div>
