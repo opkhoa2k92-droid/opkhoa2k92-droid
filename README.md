@@ -20,13 +20,13 @@
 <table>
   <tr>
     <td width="100%">
-      <strong>Cyber Detective</strong>  ·  <code>C++</code> <code>Winsock / IPC</code> <code>Gemini API</code><br/>
+      <a href="LINK_REPO_CUA_BRO"><strong>Cyber Detective</strong></a>  ·  <code>C++</code> <code>Winsock / IPC</code> <code>Gemini API</code><br/>
       <sub>Standalone desktop anti-scam & security utility combining local offline heuristic analysis with online AI risk scoring over a TCP IPC pipeline.</sub>
     </td>
   </tr>
 </table>
 
-> Sau này bro có thêm repo sản phẩm mới (hoặc muốn gắn link thẳng vào tên **Cyber Detective**) chỉ cần bọc thành `<a href="URL_REPO"><strong>Cyber Detective</strong></a>` và thêm 1 thẻ `<tr>` tương tự là gọn.
+> 
 
 ---
 
